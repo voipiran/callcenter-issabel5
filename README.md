@@ -1,16 +1,5 @@
-  ___               _          _ 
- |_ _|___ ___  __ _| |__   ___| |
-  | |/ __/ __|/ _` | '_ \ / _ \ |
-  | |\__ \__ \ (_| | |_) |  __/ |
- |___|___/___/\__,_|_.__/ \___|_|
-
-# Issabel Call Center 5 — VOIPIRAN
-
-Issabel is an open source distribution and GUI for Unified Communications systems forked from Elastix&copy;.
-
-It uses [Asterisk](https://www.asterisk.org/) open-source PBX software as its core.
-
-## About
+Call Center Community Edition for [Issabel v5](https://www.issabel.org/)
+==========
 
 Call Center Module for Issabel 5, updated by the Issabel community for installation on Rocky Linux 8, with PHP compatibility from 7.4 up to 8.0, supporting callback and agent modes.
 
@@ -47,32 +36,13 @@ mode, enables the `issabeldialer` service, and reports the service status.
 Create a backup of the Issabel configuration and databases before installing.
 The installer is not intended for Issabel 4.
 
-## Local installation and development
+>You should have received a copy of the GNU General Public License
+>along with this program; if not, write to the Free Software
+>Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
 
-To install the checkout currently on the server instead of cloning from
-GitHub, run:
+Trademarks
+----
 
-```bash
-cd /path/to/callcenter-issabel5
-bash build/5.0/install-issabel-callcenter.sh --local
-```
+[Issabel](https://www.issabel.org/ "Issabel Home Page") is an open source distribution and GUI for Unified Communications systems forked from Elastix&copy;
 
-The repository's VOIPIRAN wrapper is `install-voipiran.sh`. It clones the
-repository into `/usr/src/callcenter-issabel5` and invokes the official
-installer with `--local`.
-
-## Logs and service checks
-
-```bash
-systemctl status issabeldialer
-journalctl -u issabeldialer -n 100 --no-pager
-```
-
-The dialer uses ECCP over TLS on port `20005`. Its certificate is managed by:
-
-```bash
-/opt/issabel/dialer/eccp-cert.sh
-```
-
-For installation, update, and removal details, see the scripts under
-`build/5.0/`.
+It uses the [Asterisk©](http://www.asterisk.org/ "Asterisk Home Page") open source PBX software as its core.
